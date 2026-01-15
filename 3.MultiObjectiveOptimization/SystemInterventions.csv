@@ -1,0 +1,39 @@
+Name,System,DesignOption,Detail,Event,EventFrequency,PipeFraction,TotalLifespan,Duration (days)
+Alya,DN200,Ductile Iron,Leak repair (corrosion-related break),PLR,30,0.01,100,1
+Alya,DN200,Polyvinyl Chloride,Leak repair (brittle/local failure),PLR,40,0.01,60,1
+Alya,DN200,Polyvinyl Chloride,Partial pipe replacement,PPR,40,0.2,60,3
+Alya,DN200,High-Density Polyethylene,Leak repair (local damage/weld defect),PLR,50,0.01,100,1
+Alya,DN200,Ductile Iron,Partial pipe replacement,PPR,60,0.2,100,3
+Alya,DN200,Polyvinyl Chloride,Full pipe replacement,PFR,60,1,60,7
+Alya,DN200,High-Density Polyethylene,Local pipe section replacement,PSR,70,0.2,100,10
+Alya,DN200,Ductile Iron,Internal/external pipe rehabilitation (lining),IEPR,80,0.1,100,10
+Alya,DN200,High-Density Polyethylene,Major pipe rehabilitation at end of horizon,PMR,100,0.5,100,30
+Birgit,Asphalt road,Hot Mix Asphalt (HMA) pavement,,M,3,,60,2
+Birgit,Asphalt road,Warm Mix Asphalt (WMA) pavement,,M,3,,60,2
+Birgit,Asphalt road,Reclaimed Asphalt Pavement (RAP30),,M,3,,60,2
+Birgit,Asphalt road,Hot Mix Asphalt (HMA) pavement,,MS,8,,60,3
+Birgit,Asphalt road,Warm Mix Asphalt (WMA) pavement,,MS,8,,60,3
+Birgit,Asphalt road,Reclaimed Asphalt Pavement (RAP30),,MS,8,,60,3
+Birgit,Asphalt road,Hot Mix Asphalt (HMA) pavement,,SDO,12,,60,7
+Birgit,Asphalt road,Warm Mix Asphalt (WMA) pavement,,SDO,12,,60,7
+Birgit,Asphalt road,Reclaimed Asphalt Pavement (RAP30),,SDO,12,,60,7
+Birgit,Asphalt road,Hot Mix Asphalt (HMA) pavement,,DR,30,,60,21
+Birgit,Asphalt road,Warm Mix Asphalt (WMA) pavement,,DR,30,,60,21
+Birgit,Asphalt road,Reclaimed Asphalt Pavement (RAP30),,DR,30,,60,21
+Mohammadreza,Stormwater Manholes,Reinforced concrete (900-1000-1100mm),Routine inspection (visual/CCTV),MI,5,1,75,0.3
+Mohammadreza,Stormwater Manholes,Reinforced concrete (900-1000-1100mm),Cleaning ,MCL,5,1,75,2
+Mohammadreza,Stormwater Manholes,Reinforced concrete (900-1000-1100mm),"Minor local repair (cracks, joints, cover)",MLR,15,0.2,75,1
+Mohammadreza,Stormwater Manholes,Reinforced concrete (900-1000-1100mm), major rehabilitation / partial relining,REH,40,0.8,75,3
+Mohammadreza,Stormwater Manholes,Reinforced concrete (900-1000-1100mm),Full manhole replacement,RPL,75,1,75,5
+Natalie,Water Tank,HDPE ,Chemical cleaning,CL,1,,30,2
+Natalie,Water Tank,Steel,Chemical cleaning,CL,2,,50,3
+Natalie,Water Tank,F. Cement,Chemical cleaning,CL,5,,75,4
+Natalie,Water Tank,Steel,Leak Patch,TLR,5,,50,6
+Natalie,Water Tank,F. Cement,Leak Patch,TLR,10,,75,8
+Natalie,Water Tank,HDPE ,Leak Patch,TLR,15,,30,4
+Natalie,Water Tank,HDPE ,Tank Replacement,TFR,30,,30,5
+Natalie,Water Tank,Steel,Tank Replacement,TFR,50,,50,15
+Natalie,Water Tank,F. Cement,Tank Replacement,TFR,75,,75,20
+Yansen,DN300,Existing DN300 pipe,Reactive repair (RR),PI3,1,,75,75
+Yansen,DN300,DI / HDPE / PVC / GRP,Partial renewal (PR),PPR3,30,,75,2
+Yansen,DN300,DI / HDPE / PVC / GRP,Replacement (RP),PRP3,75,,75,1

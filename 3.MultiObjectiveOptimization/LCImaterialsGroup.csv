@@ -1,0 +1,29 @@
+owner,system,material,scope,quantities,energy,CO2,NOx,SO2,cost
+Alya,DN200,Ductile Iron,DI,1,20580,9855,14.6,11.7,361660
+Alya,DN200,Polyvinyl Chloride,PVC,1,63640,6546,17.41,13.94,449048
+Alya,DN200,High-Density Polyethylene,HDPE,1,78970,5630,18.8,14.99,582328
+Mohammadreza,Stormwater Manholes,Reinforced concrete 900 mm,RC,1,30,315,0.47,0.37,1950
+Mohammadreza,Stormwater Manholes,Reinforced concrete 1000 mm,RC,1,30,315,0.47,0.37,2650
+Mohammadreza,Stormwater Manholes,Reinforced concrete 1100 mm,RC,1,30,315,0.47,0.37,3450
+Natalie,Water Tank Processing,HDPE,HDPE,155,4899,0.17701,6.93E-05,0.000238041,25.80645
+Natalie,Water Tank Processing,Galvanized steel,Steel,225,154.3,0.002113,1.21E-06,4.81E-06,1
+Natalie,Water Tank Processing,PVC liner,Steel,10,121.3,4.142,0.002906,0.010953333,1.2
+Natalie,Water Tank Processing,Cement,F.Tank,400,2060,0.461806,0.000164,0.000654167,0.22
+Natalie,Water Tank Processing,Aggregates,F.Tank,0.175,0.03453,2.03E-06,3.28E-09,8.01E-09,1.54
+Natalie,Water Tank Processing,Steel mesh,F.Tank,1.5,7.913,8.18E-05,5.00E-08,1.77E-07,12.7
+Natalie,Water Tank End of Life,HDPE,HDPE,155,593.048,0.231071,7.49E-06,3.73E-05,25.80645
+Natalie,Water Tank End of Life,Galvanized steel,Steel,225,0.36481,3.62E-06,2.98E-09,7.53E-09,1
+Natalie,Water Tank End of Life,PVC liner,Steel,10,0.85934,1.915712,-2.30E-06,8.35E-05,1.2
+Natalie,Water Tank End of Life,Cement,F.Tank,400,0,0,0,0,0.22
+Natalie,Water Tank End of Life,Aggregates,F.Tank,0.175,0.165254,8.64E-06,1.32E-08,3.88E-08,1.54
+Natalie,Water Tank End of Life,Steel mesh,F.Tank,1.5,0.063775,6.34E-07,5.22E-10,1.32E-09,12.7
+Yansen,DN300,Ductile Iron,per kg,1,2000,1.9,0.6,1.5,1500
+Yansen,DN300,HDPE,per kg,1,850,2.5,0.2,0.02,1400
+Yansen,DN300,PVC,per kg,1,900,2.2,0.15,0.03,1200
+Yansen,DN300,GRP,per kg,1,1600,3.1,0.25,0.04,3000
+Yansen,DN300,Granular,per tonne,1,15,0.5,0.02,0.01,25
+Yansen,DN300,Asphalt (binder),5% of mix,1,60.88,11,0.06641,0.00638,550
+Yansen,DN300,Asphalt (aggregate),95% of mix,1,0.0029,2,0.076,0.00492,20
+Birgit,Asphalt road,HMA,HMA,1,1900,53.7,0.54,0.2,40320
+Birgit,Asphalt road,WMA,WMA,1,1425,42.96,0.338,0.15,41126
+Birgit,Asphalt road,RAP30,RAP30,1,1596,42.96,0.378,0.168,36288
